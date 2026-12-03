@@ -1,0 +1,5 @@
+{
+  "name": "book-to-skill",
+  "description": "Turn any book, document folder, or source file into a structured, on-demand agent skill.",
+  "requestFramePermissions": []
+}
